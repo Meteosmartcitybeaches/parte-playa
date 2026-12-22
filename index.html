@@ -181,7 +181,7 @@
       <a href="https://www.google.com/maps" target="_blank" rel="noopener">Google Maps</a> ·
       <a href="https://www.dgt.es/conoce-el-estado-del-trafico/" target="_blank" rel="noopener">DGT</a>.</p>
     <div class="note">
-      <b>Apta</b> = lluvia &lt; 50 %, nubes &lt; 70 % y temperatura &gt; 20 °C. Mañana: 10–14 h. Tarde: 14–18 h. Lluvia y temperatura: máximo de la franja; nubes y viento: media. «Lluvia a 8 h» es el máximo de mañana y tarde.
+      <b>Apta</b> = lluvia &lt; 50 %, nubes &lt; 70 % y temperatura &gt; 20 °C. Mañana: 10–14 h. Tarde: 14–18 h. Lluvia y temperatura: máximo de la franja; nubes y viento: media. Viento y racha en km/h. «Lluvia a 8 h» es el máximo de mañana y tarde.
       Mareas en hora peninsular, sobre el cero del puerto, ±10 min según la playa; coeficiente aproximado (~), calculado con la carrera de marea. Agua: modelo mar adentro, puede variar en la orilla.
       <br><b>Es una estimación: comprueba el parte, el estado del mar y la bandera antes de salir.</b>
     </div>
@@ -300,8 +300,8 @@ function bandHTML(titulo, b){
     + '<div class="row">'+IC.nubes+'Nubes<span class="v tnum">'+b.nubes+'%</span></div>'
     + '<div class="row">'+IC.temp+'Aire<span class="v tnum">'+b.temp+'°</span></div>'
     + '<div class="row">'+IC.uv+'UV<span class="v tnum">'+dato(b.uv)+'</span></div>'
-    + '<div class="row">'+flechaViento(b.dir)+'Viento<span class="v tnum">'+card16(b.dir)+' '+b.viento+' km/h</span></div>'
-    + '<div class="row">'+IC.viento+'Racha<span class="v tnum">'+dato(b.racha)+' km/h</span></div>'
+    + '<div class="row">'+flechaViento(b.dir)+'Viento<span class="v tnum">'+card16(b.dir)+' '+b.viento+'</span></div>'
+    + '<div class="row">'+IC.viento+'Racha<span class="v tnum">'+dato(b.racha)+'</span></div>'
     + '</div>';
 }
 function tideHTML(dia){
