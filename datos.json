@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T14:14:53+00:00",
+ "generado": "2026-12-22T14:25:56+00:00",
  "avisos": [],
  "dias": {
   "2026-12-22": {
@@ -983,7 +983,7 @@
     "san-lorenzo": {
      "m": {
       "lluvia": 1,
-      "nubes": 10,
+      "nubes": 24,
       "temp": 15,
       "uv": 2,
       "viento": 8,
@@ -992,7 +992,7 @@
      },
      "t": {
       "lluvia": 11,
-      "nubes": 5,
+      "nubes": 42,
       "temp": 15,
       "uv": 2,
       "viento": 8,
@@ -1003,7 +1003,7 @@
     "la-nora": {
      "m": {
       "lluvia": 1,
-      "nubes": 10,
+      "nubes": 14,
       "temp": 14,
       "uv": 2,
       "viento": 6,
@@ -1012,7 +1012,7 @@
      },
      "t": {
       "lluvia": 8,
-      "nubes": 5,
+      "nubes": 34,
       "temp": 14,
       "uv": 2,
       "viento": 9,
@@ -1023,7 +1023,7 @@
     "espana": {
      "m": {
       "lluvia": 1,
-      "nubes": 9,
+      "nubes": 14,
       "temp": 14,
       "uv": 2,
       "viento": 7,
@@ -1032,7 +1032,7 @@
      },
      "t": {
       "lluvia": 7,
-      "nubes": 5,
+      "nubes": 34,
       "temp": 14,
       "uv": 2,
       "viento": 9,
@@ -1103,7 +1103,7 @@
     "la-griega": {
      "m": {
       "lluvia": 0,
-      "nubes": 9,
+      "nubes": 11,
       "temp": 16,
       "uv": 2,
       "viento": 8,
@@ -1112,7 +1112,7 @@
      },
      "t": {
       "lluvia": 1,
-      "nubes": 7,
+      "nubes": 44,
       "temp": 16,
       "uv": 2,
       "viento": 7,
@@ -1123,7 +1123,7 @@
     "la-espasa": {
      "m": {
       "lluvia": 0,
-      "nubes": 9,
+      "nubes": 11,
       "temp": 16,
       "uv": 2,
       "viento": 8,
@@ -1132,7 +1132,7 @@
      },
      "t": {
       "lluvia": 1,
-      "nubes": 7,
+      "nubes": 44,
       "temp": 16,
       "uv": 2,
       "viento": 7,
@@ -1143,7 +1143,7 @@
     "vega": {
      "m": {
       "lluvia": 0,
-      "nubes": 8,
+      "nubes": 11,
       "temp": 16,
       "uv": 2,
       "viento": 6,
@@ -1152,7 +1152,7 @@
      },
      "t": {
       "lluvia": 1,
-      "nubes": 8,
+      "nubes": 52,
       "temp": 16,
       "uv": 2,
       "viento": 7,
@@ -1163,7 +1163,7 @@
     "celoriu": {
      "m": {
       "lluvia": 0,
-      "nubes": 8,
+      "nubes": 11,
       "temp": 16,
       "uv": 2,
       "viento": 6,
@@ -1172,7 +1172,7 @@
      },
      "t": {
       "lluvia": 2,
-      "nubes": 8,
+      "nubes": 53,
       "temp": 16,
       "uv": 2,
       "viento": 4,
