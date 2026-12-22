@@ -1,0 +1,54 @@
+name: Actualizar y publicar el parte
+
+on:
+  schedule:
+    - cron: "23 5,8,11,14,17,20 * * *"   # seis veces al día
+      timezone: "Europe/Madrid"
+  workflow_dispatch:                      # botón «Run workflow»
+  push:
+    branches: [main]
+
+permissions:
+  contents: write     # guardar datos.json
+  pages: write        # publicar la web
+  id-token: write
+
+concurrency:
+  group: parte
+  cancel-in-progress: false
+
+jobs:
+  parte:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.publicar.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+
+      - name: Descargar datos
+        run: python3 actualizar.py
+
+      - name: Guardar datos.json en el repositorio
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add datos.json
+          git commit -m "Datos actualizados" || exit 0
+          git pull --rebase origin main
+          git push origin HEAD:main
+
+      - name: Preparar la web
+        run: |
+          mkdir _site
+          cp index.html datos.json _site/
+
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+      - id: publicar
+        uses: actions/deploy-pages@v5
