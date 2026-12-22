@@ -1,0 +1,1221 @@
+{
+ "generado": "2026-12-22T09:43:57+00:00",
+ "avisos": [],
+ "dias": {
+  "2026-12-22": {
+   "playas": {
+    "san-lorenzo": {
+     "m": {
+      "lluvia": 70,
+      "nubes": 100,
+      "temp": 14,
+      "uv": 1,
+      "viento": 32,
+      "racha": 50,
+      "dir": 313
+     },
+     "t": {
+      "lluvia": 73,
+      "nubes": 100,
+      "temp": 14,
+      "uv": 1,
+      "viento": 23,
+      "racha": 48,
+      "dir": 312
+     }
+    },
+    "la-nora": {
+     "m": {
+      "lluvia": 90,
+      "nubes": 100,
+      "temp": 13,
+      "uv": 1,
+      "viento": 36,
+      "racha": 52,
+      "dir": 318
+     },
+     "t": {
+      "lluvia": 73,
+      "nubes": 100,
+      "temp": 12,
+      "uv": 1,
+      "viento": 23,
+      "racha": 57,
+      "dir": 317
+     }
+    },
+    "espana": {
+     "m": {
+      "lluvia": 95,
+      "nubes": 100,
+      "temp": 13,
+      "uv": 2,
+      "viento": 37,
+      "racha": 55,
+      "dir": 317
+     },
+     "t": {
+      "lluvia": 85,
+      "nubes": 100,
+      "temp": 13,
+      "uv": 2,
+      "viento": 25,
+      "racha": 59,
+      "dir": 311
+     }
+    },
+    "el-silencio": {
+     "m": {
+      "lluvia": 58,
+      "nubes": 100,
+      "temp": 12,
+      "uv": 1,
+      "viento": 22,
+      "racha": 53,
+      "dir": 292
+     },
+     "t": {
+      "lluvia": 68,
+      "nubes": 99,
+      "temp": 12,
+      "uv": 1,
+      "viento": 21,
+      "racha": 46,
+      "dir": 288
+     }
+    },
+    "concha-artedo": {
+     "m": {
+      "lluvia": 58,
+      "nubes": 100,
+      "temp": 12,
+      "uv": 1,
+      "viento": 22,
+      "racha": 53,
+      "dir": 292
+     },
+     "t": {
+      "lluvia": 68,
+      "nubes": 99,
+      "temp": 12,
+      "uv": 1,
+      "viento": 21,
+      "racha": 46,
+      "dir": 288
+     }
+    },
+    "san-pedro": {
+     "m": {
+      "lluvia": 58,
+      "nubes": 100,
+      "temp": 12,
+      "uv": 1,
+      "viento": 22,
+      "racha": 53,
+      "dir": 292
+     },
+     "t": {
+      "lluvia": 68,
+      "nubes": 99,
+      "temp": 12,
+      "uv": 1,
+      "viento": 21,
+      "racha": 46,
+      "dir": 288
+     }
+    },
+    "la-griega": {
+     "m": {
+      "lluvia": 98,
+      "nubes": 100,
+      "temp": 12,
+      "uv": 1,
+      "viento": 23,
+      "racha": 57,
+      "dir": 310
+     },
+     "t": {
+      "lluvia": 75,
+      "nubes": 100,
+      "temp": 13,
+      "uv": 1,
+      "viento": 22,
+      "racha": 50,
+      "dir": 314
+     }
+    },
+    "la-espasa": {
+     "m": {
+      "lluvia": 98,
+      "nubes": 100,
+      "temp": 12,
+      "uv": 1,
+      "viento": 22,
+      "racha": 52,
+      "dir": 306
+     },
+     "t": {
+      "lluvia": 75,
+      "nubes": 100,
+      "temp": 12,
+      "uv": 1,
+      "viento": 19,
+      "racha": 40,
+      "dir": 293
+     }
+    },
+    "vega": {
+     "m": {
+      "lluvia": 90,
+      "nubes": 100,
+      "temp": 13,
+      "uv": 2,
+      "viento": 39,
+      "racha": 60,
+      "dir": 311
+     },
+     "t": {
+      "lluvia": 75,
+      "nubes": 100,
+      "temp": 13,
+      "uv": 2,
+      "viento": 25,
+      "racha": 56,
+      "dir": 300
+     }
+    },
+    "celoriu": {
+     "m": {
+      "lluvia": 100,
+      "nubes": 100,
+      "temp": 13,
+      "uv": 1,
+      "viento": 27,
+      "racha": 54,
+      "dir": 300
+     },
+     "t": {
+      "lluvia": 98,
+      "nubes": 100,
+      "temp": 13,
+      "uv": 1,
+      "viento": 29,
+      "racha": 64,
+      "dir": 298
+     }
+    }
+   },
+   "mar": {
+    "agua": {
+     "san-lorenzo": 13,
+     "la-nora": 13,
+     "espana": 14,
+     "el-silencio": 14,
+     "concha-artedo": 14,
+     "san-pedro": 14,
+     "la-griega": 15,
+     "la-espasa": 15,
+     "vega": 15,
+     "celoriu": 15
+    },
+    "olas": 3.9
+   },
+   "mareas": {
+    "coef": 75,
+    "datos": [
+     [
+      "Pleamar",
+      "02:22",
+      3.841
+     ],
+     [
+      "Bajamar",
+      "08:34",
+      0.973
+     ],
+     [
+      "Pleamar",
+      "14:51",
+      3.897
+     ],
+     [
+      "Bajamar",
+      "20:53",
+      0.892
+     ]
+    ]
+   }
+  },
+  "2026-12-23": {
+   "playas": {
+    "san-lorenzo": {
+     "m": {
+      "lluvia": 8,
+      "nubes": 95,
+      "temp": 15,
+      "uv": 1,
+      "viento": 6,
+      "racha": 14,
+      "dir": 225
+     },
+     "t": {
+      "lluvia": 3,
+      "nubes": 100,
+      "temp": 15,
+      "uv": 2,
+      "viento": 4,
+      "racha": 10,
+      "dir": 348
+     }
+    },
+    "la-nora": {
+     "m": {
+      "lluvia": 8,
+      "nubes": 99,
+      "temp": 14,
+      "uv": 1,
+      "viento": 6,
+      "racha": 14,
+      "dir": 226
+     },
+     "t": {
+      "lluvia": 5,
+      "nubes": 100,
+      "temp": 15,
+      "uv": 2,
+      "viento": 3,
+      "racha": 10,
+      "dir": 255
+     }
+    },
+    "espana": {
+     "m": {
+      "lluvia": 13,
+      "nubes": 100,
+      "temp": 14,
+      "uv": 1,
+      "viento": 5,
+      "racha": 14,
+      "dir": 226
+     },
+     "t": {
+      "lluvia": 3,
+      "nubes": 100,
+      "temp": 14,
+      "uv": 2,
+      "viento": 3,
+      "racha": 10,
+      "dir": 275
+     }
+    },
+    "el-silencio": {
+     "m": {
+      "lluvia": 3,
+      "nubes": 93,
+      "temp": 16,
+      "uv": 2,
+      "viento": 6,
+      "racha": 14,
+      "dir": 237
+     },
+     "t": {
+      "lluvia": 3,
+      "nubes": 100,
+      "temp": 15,
+      "uv": 2,
+      "viento": 3,
+      "racha": 10,
+      "dir": 291
+     }
+    },
+    "concha-artedo": {
+     "m": {
+      "lluvia": 3,
+      "nubes": 93,
+      "temp": 16,
+      "uv": 2,
+      "viento": 6,
+      "racha": 14,
+      "dir": 237
+     },
+     "t": {
+      "lluvia": 3,
+      "nubes": 100,
+      "temp": 15,
+      "uv": 2,
+      "viento": 3,
+      "racha": 10,
+      "dir": 291
+     }
+    },
+    "san-pedro": {
+     "m": {
+      "lluvia": 3,
+      "nubes": 93,
+      "temp": 16,
+      "uv": 2,
+      "viento": 6,
+      "racha": 14,
+      "dir": 237
+     },
+     "t": {
+      "lluvia": 3,
+      "nubes": 100,
+      "temp": 15,
+      "uv": 2,
+      "viento": 3,
+      "racha": 10,
+      "dir": 291
+     }
+    },
+    "la-griega": {
+     "m": {
+      "lluvia": 0,
+      "nubes": 100,
+      "temp": 14,
+      "uv": 1,
+      "viento": 8,
+      "racha": 18,
+      "dir": 237
+     },
+     "t": {
+      "lluvia": 3,
+      "nubes": 100,
+      "temp": 14,
+      "uv": 1,
+      "viento": 3,
+      "racha": 11,
+      "dir": 290
+     }
+    },
+    "la-espasa": {
+     "m": {
+      "lluvia": 0,
+      "nubes": 100,
+      "temp": 14,
+      "uv": 1,
+      "viento": 7,
+      "racha": 15,
+      "dir": 249
+     },
+     "t": {
+      "lluvia": 3,
+      "nubes": 100,
+      "temp": 14,
+      "uv": 1,
+      "viento": 3,
+      "racha": 12,
+      "dir": 253
+     }
+    },
+    "vega": {
+     "m": {
+      "lluvia": 3,
+      "nubes": 100,
+      "temp": 14,
+      "uv": 1,
+      "viento": 6,
+      "racha": 18,
+      "dir": 203
+     },
+     "t": {
+      "lluvia": 3,
+      "nubes": 100,
+      "temp": 14,
+      "uv": 1,
+      "viento": 3,
+      "racha": 16,
+      "dir": 253
+     }
+    },
+    "celoriu": {
+     "m": {
+      "lluvia": 8,
+      "nubes": 100,
+      "temp": 14,
+      "uv": 2,
+      "viento": 10,
+      "racha": 19,
+      "dir": 248
+     },
+     "t": {
+      "lluvia": 5,
+      "nubes": 100,
+      "temp": 14,
+      "uv": 2,
+      "viento": 6,
+      "racha": 13,
+      "dir": 256
+     }
+    }
+   },
+   "mar": {
+    "agua": {
+     "san-lorenzo": 13,
+     "la-nora": 13,
+     "espana": 14,
+     "el-silencio": 14,
+     "concha-artedo": 14,
+     "san-pedro": 14,
+     "la-griega": 15,
+     "la-espasa": 15,
+     "vega": 15,
+     "celoriu": 15
+    },
+    "olas": 2.9
+   },
+   "mareas": {
+    "coef": 83,
+    "datos": [
+     [
+      "Pleamar",
+      "03:13",
+      4.08
+     ],
+     [
+      "Bajamar",
+      "09:27",
+      0.742
+     ],
+     [
+      "Pleamar",
+      "15:44",
+      4.073
+     ],
+     [
+      "Bajamar",
+      "21:43",
+      0.748
+     ]
+    ]
+   }
+  },
+  "2026-12-24": {
+   "playas": {
+    "san-lorenzo": {
+     "m": {
+      "lluvia": 0,
+      "nubes": 6,
+      "temp": 15,
+      "uv": 2,
+      "viento": 7,
+      "racha": 12,
+      "dir": 190
+     },
+     "t": {
+      "lluvia": 0,
+      "nubes": 9,
+      "temp": 16,
+      "uv": 2,
+      "viento": 3,
+      "racha": 8,
+      "dir": 189
+     }
+    },
+    "la-nora": {
+     "m": {
+      "lluvia": 0,
+      "nubes": 8,
+      "temp": 16,
+      "uv": 2,
+      "viento": 5,
+      "racha": 10,
+      "dir": 183
+     },
+     "t": {
+      "lluvia": 0,
+      "nubes": 10,
+      "temp": 16,
+      "uv": 2,
+      "viento": 2,
+      "racha": 7,
+      "dir": 241
+     }
+    },
+    "espana": {
+     "m": {
+      "lluvia": 0,
+      "nubes": 11,
+      "temp": 15,
+      "uv": 2,
+      "viento": 6,
+      "racha": 10,
+      "dir": 193
+     },
+     "t": {
+      "lluvia": 0,
+      "nubes": 11,
+      "temp": 16,
+      "uv": 2,
+      "viento": 2,
+      "racha": 4,
+      "dir": 50
+     }
+    },
+    "el-silencio": {
+     "m": {
+      "lluvia": 0,
+      "nubes": 83,
+      "temp": 15,
+      "uv": 2,
+      "viento": 4,
+      "racha": 15,
+      "dir": 157
+     },
+     "t": {
+      "lluvia": 0,
+      "nubes": 47,
+      "temp": 16,
+      "uv": 2,
+      "viento": 3,
+      "racha": 8,
+      "dir": 91
+     }
+    },
+    "concha-artedo": {
+     "m": {
+      "lluvia": 0,
+      "nubes": 83,
+      "temp": 15,
+      "uv": 2,
+      "viento": 4,
+      "racha": 15,
+      "dir": 157
+     },
+     "t": {
+      "lluvia": 0,
+      "nubes": 47,
+      "temp": 16,
+      "uv": 2,
+      "viento": 3,
+      "racha": 8,
+      "dir": 91
+     }
+    },
+    "san-pedro": {
+     "m": {
+      "lluvia": 0,
+      "nubes": 83,
+      "temp": 15,
+      "uv": 2,
+      "viento": 4,
+      "racha": 15,
+      "dir": 157
+     },
+     "t": {
+      "lluvia": 0,
+      "nubes": 47,
+      "temp": 16,
+      "uv": 2,
+      "viento": 3,
+      "racha": 8,
+      "dir": 91
+     }
+    },
+    "la-griega": {
+     "m": {
+      "lluvia": 0,
+      "nubes": 14,
+      "temp": 15,
+      "uv": 2,
+      "viento": 5,
+      "racha": 11,
+      "dir": 204
+     },
+     "t": {
+      "lluvia": 0,
+      "nubes": 18,
+      "temp": 15,
+      "uv": 2,
+      "viento": 5,
+      "racha": 10,
+      "dir": 81
+     }
+    },
+    "la-espasa": {
+     "m": {
+      "lluvia": 0,
+      "nubes": 14,
+      "temp": 15,
+      "uv": 2,
+      "viento": 5,
+      "racha": 11,
+      "dir": 204
+     },
+     "t": {
+      "lluvia": 0,
+      "nubes": 18,
+      "temp": 15,
+      "uv": 2,
+      "viento": 5,
+      "racha": 10,
+      "dir": 81
+     }
+    },
+    "vega": {
+     "m": {
+      "lluvia": 0,
+      "nubes": 11,
+      "temp": 16,
+      "uv": 2,
+      "viento": 4,
+      "racha": 8,
+      "dir": 169
+     },
+     "t": {
+      "lluvia": 0,
+      "nubes": 19,
+      "temp": 16,
+      "uv": 2,
+      "viento": 2,
+      "racha": 6,
+      "dir": 123
+     }
+    },
+    "celoriu": {
+     "m": {
+      "lluvia": 0,
+      "nubes": 14,
+      "temp": 15,
+      "uv": 2,
+      "viento": 4,
+      "racha": 9,
+      "dir": 178
+     },
+     "t": {
+      "lluvia": 0,
+      "nubes": 18,
+      "temp": 16,
+      "uv": 2,
+      "viento": 3,
+      "racha": 6,
+      "dir": 76
+     }
+    }
+   },
+   "mar": {
+    "agua": {
+     "san-lorenzo": 14,
+     "la-nora": 14,
+     "espana": 14,
+     "el-silencio": 14,
+     "concha-artedo": 14,
+     "san-pedro": 14,
+     "la-griega": 15,
+     "la-espasa": 15,
+     "vega": 15,
+     "celoriu": 15
+    },
+    "olas": 3.1
+   },
+   "mareas": {
+    "coef": 93,
+    "datos": [
+     [
+      "Pleamar",
+      "04:03",
+      4.294
+     ],
+     [
+      "Bajamar",
+      "10:19",
+      0.558
+     ],
+     [
+      "Pleamar",
+      "16:35",
+      4.195
+     ],
+     [
+      "Bajamar",
+      "22:33",
+      0.654
+     ]
+    ]
+   }
+  },
+  "2026-12-25": {
+   "playas": {
+    "san-lorenzo": {
+     "m": {
+      "lluvia": 0,
+      "nubes": 5,
+      "temp": 15,
+      "uv": 2,
+      "viento": 9,
+      "racha": 14,
+      "dir": 192
+     },
+     "t": {
+      "lluvia": 0,
+      "nubes": 9,
+      "temp": 16,
+      "uv": 2,
+      "viento": 3,
+      "racha": 8,
+      "dir": 196
+     }
+    },
+    "la-nora": {
+     "m": {
+      "lluvia": 0,
+      "nubes": 4,
+      "temp": 16,
+      "uv": 2,
+      "viento": 4,
+      "racha": 10,
+      "dir": 172
+     },
+     "t": {
+      "lluvia": 0,
+      "nubes": 10,
+      "temp": 16,
+      "uv": 2,
+      "viento": 2,
+      "racha": 5,
+      "dir": 254
+     }
+    },
+    "espana": {
+     "m": {
+      "lluvia": 0,
+      "nubes": 3,
+      "temp": 16,
+      "uv": 2,
+      "viento": 6,
+      "racha": 11,
+      "dir": 196
+     },
+     "t": {
+      "lluvia": 0,
+      "nubes": 10,
+      "temp": 16,
+      "uv": 2,
+      "viento": 2,
+      "racha": 8,
+      "dir": 60
+     }
+    },
+    "el-silencio": {
+     "m": {
+      "lluvia": 0,
+      "nubes": 0,
+      "temp": 16,
+      "uv": 2,
+      "viento": 4,
+      "racha": 15,
+      "dir": 143
+     },
+     "t": {
+      "lluvia": 0,
+      "nubes": 0,
+      "temp": 16,
+      "uv": 2,
+      "viento": 4,
+      "racha": 15,
+      "dir": 112
+     }
+    },
+    "concha-artedo": {
+     "m": {
+      "lluvia": 0,
+      "nubes": 0,
+      "temp": 16,
+      "uv": 2,
+      "viento": 4,
+      "racha": 15,
+      "dir": 143
+     },
+     "t": {
+      "lluvia": 0,
+      "nubes": 0,
+      "temp": 16,
+      "uv": 2,
+      "viento": 4,
+      "racha": 15,
+      "dir": 112
+     }
+    },
+    "san-pedro": {
+     "m": {
+      "lluvia": 0,
+      "nubes": 0,
+      "temp": 16,
+      "uv": 2,
+      "viento": 4,
+      "racha": 15,
+      "dir": 143
+     },
+     "t": {
+      "lluvia": 0,
+      "nubes": 0,
+      "temp": 16,
+      "uv": 2,
+      "viento": 4,
+      "racha": 15,
+      "dir": 112
+     }
+    },
+    "la-griega": {
+     "m": {
+      "lluvia": 0,
+      "nubes": 2,
+      "temp": 15,
+      "uv": 2,
+      "viento": 7,
+      "racha": 13,
+      "dir": 202
+     },
+     "t": {
+      "lluvia": 0,
+      "nubes": 11,
+      "temp": 15,
+      "uv": 2,
+      "viento": 2,
+      "racha": 7,
+      "dir": 4
+     }
+    },
+    "la-espasa": {
+     "m": {
+      "lluvia": 0,
+      "nubes": 2,
+      "temp": 15,
+      "uv": 2,
+      "viento": 7,
+      "racha": 13,
+      "dir": 202
+     },
+     "t": {
+      "lluvia": 0,
+      "nubes": 11,
+      "temp": 15,
+      "uv": 2,
+      "viento": 2,
+      "racha": 7,
+      "dir": 4
+     }
+    },
+    "vega": {
+     "m": {
+      "lluvia": 0,
+      "nubes": 3,
+      "temp": 16,
+      "uv": 2,
+      "viento": 5,
+      "racha": 8,
+      "dir": 173
+     },
+     "t": {
+      "lluvia": 0,
+      "nubes": 12,
+      "temp": 16,
+      "uv": 2,
+      "viento": 1,
+      "racha": 9,
+      "dir": 167
+     }
+    },
+    "celoriu": {
+     "m": {
+      "lluvia": 0,
+      "nubes": 5,
+      "temp": 16,
+      "uv": 2,
+      "viento": 3,
+      "racha": 8,
+      "dir": 196
+     },
+     "t": {
+      "lluvia": 0,
+      "nubes": 15,
+      "temp": 16,
+      "uv": 2,
+      "viento": 2,
+      "racha": 7,
+      "dir": 295
+     }
+    }
+   },
+   "mar": {
+    "agua": {
+     "san-lorenzo": 14,
+     "la-nora": 14,
+     "espana": 14,
+     "el-silencio": 14,
+     "concha-artedo": 14,
+     "san-pedro": 14,
+     "la-griega": 15,
+     "la-espasa": 15,
+     "vega": 15,
+     "celoriu": 15
+    },
+    "olas": 2.0
+   },
+   "mareas": {
+    "coef": 100,
+    "datos": [
+     [
+      "Pleamar",
+      "04:54",
+      4.438
+     ],
+     [
+      "Bajamar",
+      "11:10",
+      0.445
+     ],
+     [
+      "Pleamar",
+      "17:26",
+      4.226
+     ],
+     [
+      "Bajamar",
+      "23:22",
+      0.621
+     ]
+    ]
+   }
+  },
+  "2026-12-26": {
+   "playas": {
+    "san-lorenzo": {
+     "m": {
+      "lluvia": 1,
+      "nubes": 0,
+      "temp": 15,
+      "uv": 2,
+      "viento": 7,
+      "racha": 19,
+      "dir": 231
+     },
+     "t": {
+      "lluvia": 11,
+      "nubes": 5,
+      "temp": 15,
+      "uv": 2,
+      "viento": 8,
+      "racha": 22,
+      "dir": 282
+     }
+    },
+    "la-nora": {
+     "m": {
+      "lluvia": 1,
+      "nubes": 0,
+      "temp": 14,
+      "uv": 2,
+      "viento": 6,
+      "racha": 14,
+      "dir": 234
+     },
+     "t": {
+      "lluvia": 8,
+      "nubes": 5,
+      "temp": 14,
+      "uv": 2,
+      "viento": 9,
+      "racha": 15,
+      "dir": 280
+     }
+    },
+    "espana": {
+     "m": {
+      "lluvia": 1,
+      "nubes": 0,
+      "temp": 14,
+      "uv": 2,
+      "viento": 6,
+      "racha": 14,
+      "dir": 234
+     },
+     "t": {
+      "lluvia": 7,
+      "nubes": 5,
+      "temp": 14,
+      "uv": 2,
+      "viento": 9,
+      "racha": 15,
+      "dir": 280
+     }
+    },
+    "el-silencio": {
+     "m": {
+      "lluvia": 1,
+      "nubes": 6,
+      "temp": 15,
+      "uv": 2,
+      "viento": 7,
+      "racha": 18,
+      "dir": 264
+     },
+     "t": {
+      "lluvia": 7,
+      "nubes": 70,
+      "temp": 15,
+      "uv": 2,
+      "viento": 6,
+      "racha": 22,
+      "dir": 267
+     }
+    },
+    "concha-artedo": {
+     "m": {
+      "lluvia": 1,
+      "nubes": 6,
+      "temp": 15,
+      "uv": 2,
+      "viento": 7,
+      "racha": 18,
+      "dir": 264
+     },
+     "t": {
+      "lluvia": 7,
+      "nubes": 70,
+      "temp": 15,
+      "uv": 2,
+      "viento": 6,
+      "racha": 22,
+      "dir": 267
+     }
+    },
+    "san-pedro": {
+     "m": {
+      "lluvia": 1,
+      "nubes": 6,
+      "temp": 15,
+      "uv": 2,
+      "viento": 7,
+      "racha": 18,
+      "dir": 264
+     },
+     "t": {
+      "lluvia": 7,
+      "nubes": 70,
+      "temp": 15,
+      "uv": 2,
+      "viento": 6,
+      "racha": 22,
+      "dir": 267
+     }
+    },
+    "la-griega": {
+     "m": {
+      "lluvia": 0,
+      "nubes": 0,
+      "temp": 16,
+      "uv": 2,
+      "viento": 4,
+      "racha": 15,
+      "dir": 253
+     },
+     "t": {
+      "lluvia": 1,
+      "nubes": 7,
+      "temp": 16,
+      "uv": 2,
+      "viento": 7,
+      "racha": 19,
+      "dir": 291
+     }
+    },
+    "la-espasa": {
+     "m": {
+      "lluvia": 0,
+      "nubes": 0,
+      "temp": 16,
+      "uv": 2,
+      "viento": 4,
+      "racha": 15,
+      "dir": 253
+     },
+     "t": {
+      "lluvia": 1,
+      "nubes": 7,
+      "temp": 16,
+      "uv": 2,
+      "viento": 7,
+      "racha": 19,
+      "dir": 291
+     }
+    },
+    "vega": {
+     "m": {
+      "lluvia": 0,
+      "nubes": 0,
+      "temp": 16,
+      "uv": 2,
+      "viento": 4,
+      "racha": 14,
+      "dir": 245
+     },
+     "t": {
+      "lluvia": 1,
+      "nubes": 8,
+      "temp": 16,
+      "uv": 2,
+      "viento": 7,
+      "racha": 17,
+      "dir": 308
+     }
+    },
+    "celoriu": {
+     "m": {
+      "lluvia": 0,
+      "nubes": 0,
+      "temp": 16,
+      "uv": 2,
+      "viento": 4,
+      "racha": 16,
+      "dir": 290
+     },
+     "t": {
+      "lluvia": 2,
+      "nubes": 8,
+      "temp": 16,
+      "uv": 2,
+      "viento": 4,
+      "racha": 16,
+      "dir": 308
+     }
+    }
+   },
+   "mar": {
+    "agua": {
+     "san-lorenzo": 13,
+     "la-nora": 13,
+     "espana": 14,
+     "el-silencio": 14,
+     "concha-artedo": 14,
+     "san-pedro": 14,
+     "la-griega": 15,
+     "la-espasa": 15,
+     "vega": 15,
+     "celoriu": 15
+    },
+    "olas": 1.8
+   },
+   "mareas": {
+    "coef": 101,
+    "datos": [
+     [
+      "Pleamar",
+      "05:44",
+      4.483
+     ],
+     [
+      "Bajamar",
+      "12:01",
+      0.424
+     ],
+     [
+      "Pleamar",
+      "18:17",
+      4.161
+     ]
+    ]
+   }
+  }
+ }
+}
