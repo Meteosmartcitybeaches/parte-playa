@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01T05:15:17+00:00",
+ "generado": "2027-01-01T08:21:00+00:00",
  "avisos": [],
  "dias": {
   "2027-01-01": {
@@ -10,9 +10,9 @@
       "nubes": 100,
       "temp": 15,
       "uv": 1,
-      "viento": 34,
+      "viento": 40,
       "racha": 68,
-      "dir": 243
+      "dir": 241
      },
      "t": {
       "lluvia": 40,
@@ -20,7 +20,7 @@
       "temp": 16,
       "uv": 0,
       "viento": 32,
-      "racha": 68,
+      "racha": 69,
       "dir": 243
      }
     },
@@ -30,7 +30,7 @@
       "nubes": 100,
       "temp": 14,
       "uv": 1,
-      "viento": 36,
+      "viento": 41,
       "racha": 73,
       "dir": 245
      },
@@ -40,7 +40,7 @@
       "temp": 15,
       "uv": 0,
       "viento": 34,
-      "racha": 74,
+      "racha": 75,
       "dir": 245
      }
     },
@@ -50,78 +50,78 @@
       "nubes": 100,
       "temp": 14,
       "uv": 1,
-      "viento": 34,
-      "racha": 75,
-      "dir": 246
+      "viento": 42,
+      "racha": 73,
+      "dir": 247
      },
      "t": {
       "lluvia": 40,
       "nubes": 100,
       "temp": 15,
       "uv": 0,
-      "viento": 31,
+      "viento": 32,
       "racha": 75,
-      "dir": 246
+      "dir": 247
      }
     },
     "el-silencio": {
      "m": {
       "lluvia": 30,
-      "nubes": 91,
+      "nubes": 92,
       "temp": 15,
       "uv": 1,
-      "viento": 42,
-      "racha": 95,
+      "viento": 44,
+      "racha": 100,
       "dir": 246
      },
      "t": {
       "lluvia": 60,
-      "nubes": 93,
+      "nubes": 96,
       "temp": 15,
-      "uv": 1,
+      "uv": 0,
       "viento": 41,
       "racha": 91,
-      "dir": 250
+      "dir": 249
      }
     },
     "concha-artedo": {
      "m": {
       "lluvia": 30,
-      "nubes": 91,
+      "nubes": 92,
       "temp": 15,
       "uv": 1,
-      "viento": 42,
-      "racha": 95,
+      "viento": 44,
+      "racha": 100,
       "dir": 246
      },
      "t": {
       "lluvia": 60,
-      "nubes": 93,
+      "nubes": 96,
       "temp": 15,
-      "uv": 1,
+      "uv": 0,
       "viento": 41,
       "racha": 91,
-      "dir": 250
+      "dir": 249
      }
     },
     "san-pedro": {
      "m": {
       "lluvia": 30,
-      "nubes": 91,
+      "nubes": 92,
       "temp": 15,
       "uv": 1,
-      "viento": 42,
-      "racha": 95,
+      "viento": 44,
+      "racha": 100,
       "dir": 246
      },
      "t": {
       "lluvia": 60,
-      "nubes": 93,
+      "nubes": 96,
       "temp": 15,
-      "uv": 1,
+      "uv": 0,
       "viento": 41,
       "racha": 91,
-      "dir": 250
+      "dir": 249
      }
     },
     "la-griega": {
@@ -130,9 +130,9 @@
       "nubes": 100,
       "temp": 16,
       "uv": 1,
-      "viento": 29,
-      "racha": 71,
-      "dir": 254
+      "viento": 30,
+      "racha": 68,
+      "dir": 255
      },
      "t": {
       "lluvia": 28,
@@ -151,8 +151,8 @@
       "temp": 16,
       "uv": 1,
       "viento": 34,
-      "racha": 73,
-      "dir": 255
+      "racha": 71,
+      "dir": 256
      },
      "t": {
       "lluvia": 28,
@@ -160,8 +160,8 @@
       "temp": 16,
       "uv": 0,
       "viento": 33,
-      "racha": 70,
-      "dir": 255
+      "racha": 71,
+      "dir": 254
      }
     },
     "vega": {
@@ -170,16 +170,16 @@
       "nubes": 100,
       "temp": 16,
       "uv": 1,
-      "viento": 29,
-      "racha": 72,
-      "dir": 261
+      "viento": 41,
+      "racha": 70,
+      "dir": 260
      },
      "t": {
       "lluvia": 25,
       "nubes": 100,
       "temp": 17,
       "uv": 0,
-      "viento": 26,
+      "viento": 27,
       "racha": 70,
       "dir": 260
      }
@@ -190,9 +190,9 @@
       "nubes": 100,
       "temp": 18,
       "uv": 1,
-      "viento": 37,
-      "racha": 76,
-      "dir": 266
+      "viento": 36,
+      "racha": 74,
+      "dir": 265
      },
      "t": {
       "lluvia": 13,
@@ -200,8 +200,8 @@
       "temp": 18,
       "uv": 0,
       "viento": 37,
-      "racha": 75,
-      "dir": 268
+      "racha": 76,
+      "dir": 267
      }
     }
    },
@@ -253,19 +253,19 @@
       "lluvia": 78,
       "nubes": 100,
       "temp": 14,
-      "uv": 1,
-      "viento": 23,
-      "racha": 47,
+      "uv": 0,
+      "viento": 21,
+      "racha": 49,
       "dir": 295
      },
      "t": {
       "lluvia": 63,
       "nubes": 100,
-      "temp": 14,
+      "temp": 13,
       "uv": 1,
-      "viento": 18,
-      "racha": 43,
-      "dir": 284
+      "viento": 15,
+      "racha": 39,
+      "dir": 278
      }
     },
     "la-nora": {
@@ -273,19 +273,19 @@
       "lluvia": 78,
       "nubes": 100,
       "temp": 13,
-      "uv": 1,
-      "viento": 24,
+      "uv": 0,
+      "viento": 21,
       "racha": 55,
       "dir": 294
      },
      "t": {
       "lluvia": 78,
       "nubes": 100,
-      "temp": 13,
+      "temp": 12,
       "uv": 1,
-      "viento": 17,
-      "racha": 44,
-      "dir": 281
+      "viento": 15,
+      "racha": 38,
+      "dir": 274
      }
     },
     "espana": {
@@ -293,36 +293,36 @@
       "lluvia": 85,
       "nubes": 100,
       "temp": 13,
-      "uv": 1,
-      "viento": 25,
-      "racha": 58,
-      "dir": 299
+      "uv": 0,
+      "viento": 20,
+      "racha": 55,
+      "dir": 296
      },
      "t": {
       "lluvia": 90,
       "nubes": 100,
-      "temp": 13,
+      "temp": 12,
       "uv": 1,
-      "viento": 18,
-      "racha": 49,
-      "dir": 284
+      "viento": 14,
+      "racha": 41,
+      "dir": 274
      }
     },
     "el-silencio": {
      "m": {
       "lluvia": 78,
-      "nubes": 100,
+      "nubes": 99,
       "temp": 13,
       "uv": 0,
       "viento": 26,
       "racha": 64,
-      "dir": 290
+      "dir": 289
      },
      "t": {
       "lluvia": 45,
       "nubes": 100,
       "temp": 12,
-      "uv": 0,
+      "uv": 1,
       "viento": 24,
       "racha": 59,
       "dir": 288
@@ -331,12 +331,12 @@
     "concha-artedo": {
      "m": {
       "lluvia": 78,
-      "nubes": 100,
+      "nubes": 99,
       "temp": 13,
       "uv": 0,
       "viento": 26,
       "racha": 64,
-      "dir": 290
+      "dir": 289
      },
      "t": {
       "lluvia": 45,
@@ -351,12 +351,12 @@
     "san-pedro": {
      "m": {
       "lluvia": 78,
-      "nubes": 100,
+      "nubes": 99,
       "temp": 13,
       "uv": 0,
       "viento": 26,
       "racha": 64,
-      "dir": 290
+      "dir": 289
      },
      "t": {
       "lluvia": 45,
@@ -372,19 +372,19 @@
      "m": {
       "lluvia": 88,
       "nubes": 100,
-      "temp": 13,
+      "temp": 14,
       "uv": 0,
-      "viento": 22,
-      "racha": 53,
+      "viento": 20,
+      "racha": 51,
       "dir": 296
      },
      "t": {
       "lluvia": 80,
       "nubes": 100,
-      "temp": 13,
-      "uv": 1,
-      "viento": 17,
-      "racha": 54,
+      "temp": 12,
+      "uv": 0,
+      "viento": 16,
+      "racha": 41,
       "dir": 283
      }
     },
@@ -394,18 +394,18 @@
       "nubes": 100,
       "temp": 13,
       "uv": 0,
-      "viento": 19,
-      "racha": 41,
-      "dir": 281
+      "viento": 18,
+      "racha": 38,
+      "dir": 285
      },
      "t": {
       "lluvia": 80,
       "nubes": 100,
       "temp": 12,
-      "uv": 1,
-      "viento": 17,
-      "racha": 41,
-      "dir": 278
+      "uv": 0,
+      "viento": 14,
+      "racha": 34,
+      "dir": 277
      }
     },
     "vega": {
@@ -414,38 +414,38 @@
       "nubes": 100,
       "temp": 13,
       "uv": 0,
-      "viento": 22,
-      "racha": 60,
-      "dir": 288
+      "viento": 21,
+      "racha": 59,
+      "dir": 292
      },
      "t": {
       "lluvia": 88,
       "nubes": 100,
       "temp": 12,
-      "uv": 1,
-      "viento": 19,
-      "racha": 58,
-      "dir": 281
+      "uv": 0,
+      "viento": 15,
+      "racha": 45,
+      "dir": 274
      }
     },
     "celoriu": {
      "m": {
       "lluvia": 95,
       "nubes": 100,
-      "temp": 14,
+      "temp": 13,
       "uv": 0,
-      "viento": 30,
-      "racha": 59,
-      "dir": 286
+      "viento": 28,
+      "racha": 57,
+      "dir": 291
      },
      "t": {
       "lluvia": 95,
       "nubes": 100,
       "temp": 12,
       "uv": 0,
-      "viento": 26,
-      "racha": 59,
-      "dir": 272
+      "viento": 22,
+      "racha": 45,
+      "dir": 275
      }
     }
    },
@@ -736,7 +736,7 @@
       "lluvia": 54,
       "nubes": 22,
       "temp": 13,
-      "uv": 1,
+      "uv": 2,
       "viento": 9,
       "racha": 17,
       "dir": 206
@@ -745,7 +745,7 @@
       "lluvia": 49,
       "nubes": 37,
       "temp": 13,
-      "uv": 1,
+      "uv": 2,
       "viento": 5,
       "racha": 13,
       "dir": 315
@@ -756,7 +756,7 @@
       "lluvia": 51,
       "nubes": 21,
       "temp": 13,
-      "uv": 1,
+      "uv": 2,
       "viento": 7,
       "racha": 15,
       "dir": 214
@@ -765,7 +765,7 @@
       "lluvia": 49,
       "nubes": 33,
       "temp": 13,
-      "uv": 1,
+      "uv": 2,
       "viento": 4,
       "racha": 14,
       "dir": 306
@@ -776,7 +776,7 @@
       "lluvia": 59,
       "nubes": 20,
       "temp": 12,
-      "uv": 1,
+      "uv": 2,
       "viento": 7,
       "racha": 13,
       "dir": 225
@@ -785,7 +785,7 @@
       "lluvia": 50,
       "nubes": 30,
       "temp": 13,
-      "uv": 1,
+      "uv": 2,
       "viento": 4,
       "racha": 13,
       "dir": 293
@@ -796,7 +796,7 @@
       "lluvia": 53,
       "nubes": 97,
       "temp": 14,
-      "uv": 1,
+      "uv": 2,
       "viento": 3,
       "racha": 7,
       "dir": 168
@@ -805,7 +805,7 @@
       "lluvia": 40,
       "nubes": 100,
       "temp": 14,
-      "uv": 1,
+      "uv": 2,
       "viento": 2,
       "racha": 13,
       "dir": 142
@@ -856,7 +856,7 @@
       "lluvia": 61,
       "nubes": 15,
       "temp": 13,
-      "uv": 1,
+      "uv": 2,
       "viento": 9,
       "racha": 17,
       "dir": 242
@@ -865,7 +865,7 @@
       "lluvia": 52,
       "nubes": 38,
       "temp": 13,
-      "uv": 1,
+      "uv": 2,
       "viento": 7,
       "racha": 17,
       "dir": 312
@@ -876,7 +876,7 @@
       "lluvia": 61,
       "nubes": 15,
       "temp": 13,
-      "uv": 1,
+      "uv": 2,
       "viento": 9,
       "racha": 17,
       "dir": 242
@@ -885,7 +885,7 @@
       "lluvia": 52,
       "nubes": 38,
       "temp": 13,
-      "uv": 1,
+      "uv": 2,
       "viento": 7,
       "racha": 17,
       "dir": 312
@@ -905,7 +905,7 @@
       "lluvia": 54,
       "nubes": 38,
       "temp": 12,
-      "uv": 1,
+      "uv": 2,
       "viento": 3,
       "racha": 13,
       "dir": 210
@@ -925,7 +925,7 @@
       "lluvia": 55,
       "nubes": 82,
       "temp": 12,
-      "uv": 1,
+      "uv": 2,
       "viento": 6,
       "racha": 19,
       "dir": 299
@@ -978,61 +978,61 @@
     "san-lorenzo": {
      "m": {
       "lluvia": 29,
-      "nubes": 80,
+      "nubes": 64,
       "temp": 16,
-      "uv": 2,
-      "viento": 14,
-      "racha": 33,
-      "dir": 281
+      "uv": 1,
+      "viento": 11,
+      "racha": 27,
+      "dir": 274
      },
      "t": {
       "lluvia": 17,
-      "nubes": 48,
+      "nubes": 76,
       "temp": 16,
-      "uv": 2,
-      "viento": 12,
-      "racha": 34,
-      "dir": 294
+      "uv": 1,
+      "viento": 11,
+      "racha": 31,
+      "dir": 293
      }
     },
     "la-nora": {
      "m": {
       "lluvia": 25,
-      "nubes": 77,
+      "nubes": 84,
       "temp": 15,
-      "uv": 2,
-      "viento": 15,
-      "racha": 20,
-      "dir": 277
+      "uv": 1,
+      "viento": 13,
+      "racha": 19,
+      "dir": 273
      },
      "t": {
       "lluvia": 20,
-      "nubes": 54,
+      "nubes": 74,
       "temp": 15,
-      "uv": 2,
+      "uv": 1,
       "viento": 12,
-      "racha": 21,
-      "dir": 288
+      "racha": 18,
+      "dir": 292
      }
     },
     "espana": {
      "m": {
       "lluvia": 37,
-      "nubes": 77,
+      "nubes": 84,
       "temp": 15,
-      "uv": 2,
-      "viento": 15,
-      "racha": 20,
-      "dir": 277
+      "uv": 1,
+      "viento": 13,
+      "racha": 19,
+      "dir": 273
      },
      "t": {
       "lluvia": 29,
-      "nubes": 54,
+      "nubes": 74,
       "temp": 15,
-      "uv": 2,
+      "uv": 1,
       "viento": 12,
-      "racha": 21,
-      "dir": 288
+      "racha": 18,
+      "dir": 292
      }
     },
     "el-silencio": {
@@ -1040,7 +1040,7 @@
       "lluvia": 10,
       "nubes": 89,
       "temp": 16,
-      "uv": 2,
+      "uv": 1,
       "viento": 8,
       "racha": 23,
       "dir": 276
@@ -1060,7 +1060,7 @@
       "lluvia": 10,
       "nubes": 89,
       "temp": 16,
-      "uv": 2,
+      "uv": 1,
       "viento": 8,
       "racha": 23,
       "dir": 276
@@ -1069,7 +1069,7 @@
       "lluvia": 9,
       "nubes": 84,
       "temp": 16,
-      "uv": 2,
+      "uv": 1,
       "viento": 10,
       "racha": 23,
       "dir": 288
@@ -1080,7 +1080,7 @@
       "lluvia": 10,
       "nubes": 89,
       "temp": 16,
-      "uv": 2,
+      "uv": 1,
       "viento": 8,
       "racha": 23,
       "dir": 276
@@ -1089,7 +1089,7 @@
       "lluvia": 9,
       "nubes": 84,
       "temp": 16,
-      "uv": 2,
+      "uv": 1,
       "viento": 10,
       "racha": 23,
       "dir": 288
@@ -1098,81 +1098,81 @@
     "la-griega": {
      "m": {
       "lluvia": 24,
-      "nubes": 90,
+      "nubes": 85,
       "temp": 16,
-      "uv": 2,
-      "viento": 12,
-      "racha": 33,
-      "dir": 276
+      "uv": 1,
+      "viento": 10,
+      "racha": 28,
+      "dir": 283
      },
      "t": {
       "lluvia": 19,
-      "nubes": 89,
+      "nubes": 41,
       "temp": 16,
-      "uv": 2,
-      "viento": 11,
-      "racha": 33,
-      "dir": 296
+      "uv": 1,
+      "viento": 9,
+      "racha": 30,
+      "dir": 303
      }
     },
     "la-espasa": {
      "m": {
       "lluvia": 24,
-      "nubes": 90,
+      "nubes": 85,
       "temp": 16,
-      "uv": 2,
-      "viento": 12,
-      "racha": 33,
-      "dir": 276
+      "uv": 1,
+      "viento": 10,
+      "racha": 28,
+      "dir": 283
      },
      "t": {
       "lluvia": 19,
-      "nubes": 89,
+      "nubes": 41,
       "temp": 16,
-      "uv": 2,
-      "viento": 11,
-      "racha": 33,
-      "dir": 296
+      "uv": 1,
+      "viento": 9,
+      "racha": 30,
+      "dir": 303
      }
     },
     "vega": {
      "m": {
       "lluvia": 16,
-      "nubes": 95,
+      "nubes": 93,
       "temp": 16,
-      "uv": 2,
-      "viento": 12,
-      "racha": 32,
-      "dir": 275
+      "uv": 1,
+      "viento": 11,
+      "racha": 27,
+      "dir": 285
      },
      "t": {
       "lluvia": 18,
-      "nubes": 63,
+      "nubes": 34,
       "temp": 16,
-      "uv": 2,
-      "viento": 13,
-      "racha": 33,
-      "dir": 299
+      "uv": 1,
+      "viento": 11,
+      "racha": 32,
+      "dir": 301
      }
     },
     "celoriu": {
      "m": {
       "lluvia": 37,
-      "nubes": 71,
-      "temp": 16,
+      "nubes": 82,
+      "temp": 17,
       "uv": 2,
-      "viento": 11,
-      "racha": 31,
-      "dir": 257
+      "viento": 12,
+      "racha": 34,
+      "dir": 282
      },
      "t": {
       "lluvia": 29,
-      "nubes": 62,
-      "temp": 16,
+      "nubes": 90,
+      "temp": 17,
       "uv": 2,
-      "viento": 11,
-      "racha": 34,
-      "dir": 299
+      "viento": 10,
+      "racha": 32,
+      "dir": 306
      }
     }
    },
